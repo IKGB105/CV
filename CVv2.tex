@@ -68,8 +68,8 @@ platforms, not isolated pieces: board-level PCB design, power-delivery
 validation, and the digital logic underneath. Ran a DC power-integrity study
 (KiPI) on a routed ARM Cortex-M board to measure real IR drop across the
 power-distribution network, validated regulator and hot-swap designs across
-SPICE, KiCad, and COMSOL thermal FEM, and deployed a production
-hardware/firmware/software system at a food manufacturing plant. Computer
+SPICE, KiCad, and COMSOL thermal FEM, and built a
+hardware/firmware/software safety-interlock prototype for a food plant. Computer
 architecture background (RISC-V CPU model, synthesized on real FPGAs) informs
 how I read a platform from the silicon up, not just the board around it.
 }\par
@@ -131,7 +131,7 @@ how I read a platform from the silicon up, not just the board around it.
 \projtitle{IoT Safety Checklist \& Hardware Interlock System}
 \projtech{Raspberry Pi / Node.js / Shelly Smart Relay}
 \projlink{https://github.com/IKGB105/IOT-Safety-Checklist}{IKGB105/IOT-Safety-Checklist}
-\projdesc{Production system deployed at a food manufacturing plant. Digitizes pre-shift machine safety checklists and physically interlocks machine startup --- a smart relay wired into the start-button circuit only closes after the checklist is approved. Runs fully offline as its own WiFi access point, web server, and REST API. Strongest evidence of full-stack integration: hardware, firmware, and software, actually running, not a class exercise.}
+\projdesc{Prototype built for a food manufacturing plant, tested end to end (full rollout pending). Digitizes pre-shift machine safety checklists and physically interlocks machine startup --- a smart relay wired into the start-button circuit only closes after the checklist is approved. Runs fully offline as its own WiFi access point, web server, and REST API. Strongest evidence of full-stack integration: hardware, firmware, and software, actually running, not a class exercise.}
 
 % ---------------- LANGUAGES ----------------
 \cvsection{Languages}

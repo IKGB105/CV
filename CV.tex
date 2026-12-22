@@ -67,7 +67,7 @@ Electronics Engineering student (UAA, GPA 9.5/10) focused on power electronics
 and motor drives for electric and automotive systems. Built a
 three-phase inverter (STM32 SPWM with hardware dead-time, isolated gate drive) verified on a prototype
 and an analog state-observer position controller for a DC motor, and design power
-boards end to end (LTspice, KiCad, COMSOL thermal FEM, bench bring-up). Also deployed a production safety-interlock
+boards end to end (LTspice, KiCad, COMSOL thermal FEM, bench bring-up). Also built a safety-interlock prototype
 system at a food manufacturing plant.
 }\par
 
@@ -131,9 +131,9 @@ system at a food manufacturing plant.
 \projdesc{Same load, two topologies: regulator loss drops from 5.37\,W to 0.44\,W and junction temperature from $\sim$144\,°C to 44\,°C. The thermal sweep traced the buck's real limit to the catch diode and a single isolated ground via, not the regulator.}
 \vspace{1.5pt}
 
-\projtitle{IoT Safety Checklist \& Hardware Interlock (production)}
+\projtitle{IoT Safety Checklist \& Hardware Interlock (prototype)}
 \projtech{Raspberry Pi, Node.js, Shelly relay}
 \projlink{https://github.com/IKGB105/IOT-Safety-Checklist}{IKGB105/IOT-Safety-Checklist}
-\projdesc{Deployed at a food manufacturing plant: a relay in the machine start circuit only closes once the pre-shift safety checklist is approved. Runs fully offline on a Raspberry Pi, with photo evidence and WhatsApp alerts.}
+\projdesc{Built for a food plant and tested end to end (rollout pending): a relay in the machine start circuit only closes once the pre-shift safety checklist is approved. Runs offline on a Raspberry Pi, with photo evidence and WhatsApp alerts.}
 
 \end{document}
