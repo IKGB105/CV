@@ -1,5 +1,5 @@
 \documentclass[10pt]{extarticle}
-\usepackage[letterpaper,margin=0.65in,top=0.4in,bottom=0.3in]{geometry}
+\usepackage[letterpaper,margin=0.65in,top=0.35in,bottom=0.2in]{geometry}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{xcolor}
@@ -64,11 +64,10 @@ Aguascalientes, Mexico \quad\textbullet\quad
 \cvsection{Overview}
 {\fontsize{10}{13.5}\selectfont
 Electronics Engineering student (UAA, GPA 9.5/10) focused on power electronics
-and motor drives for electric and automotive systems. Built and debugged a
-three-phase inverter (STM32 SPWM with hardware dead-time, isolated gate drive)
-and an analog state-observer position controller for a DC motor, and design
-power boards end to end: LTspice simulation, KiCad layout, COMSOL thermal FEM,
-and bring-up on real hardware. Also deployed a production safety-interlock
+and motor drives for electric and automotive systems. Built a
+three-phase inverter (STM32 SPWM with hardware dead-time, isolated gate drive) verified on a prototype
+and an analog state-observer position controller for a DC motor, and design power
+boards end to end (LTspice, KiCad, COMSOL thermal FEM, bench bring-up). Also deployed a production safety-interlock
 system at a food manufacturing plant.
 }\par
 
@@ -111,19 +110,19 @@ system at a food manufacturing plant.
 \projtitle{Three-Phase Inverter for Motor Drive (team of 3)}
 \projtech{STM32H5, IR2110, HCPL opto-isolation, KiCad}
 \projlink{https://github.com/IKGB105/Three-Phase-Inverter}{IKGB105/Three-Phase-Inverter}
-\projdesc{DC-to-three-phase inverter for an electric machines course. Sine-PWM from a lookup table on the STM32H5 advanced timer (TIM1), with complementary outputs and hardware dead-time, driving IR2110 half-bridge drivers behind optocoupler isolation. Debugged shoot-through on the prototype; finished the schematic and routed the power board (power planes, high-current paths).}
+\projdesc{Electric machines course project. Sine-PWM from a lookup table on the STM32H5 advanced timer (TIM1), with complementary outputs and hardware dead-time, driving IR2110 half-bridge drivers behind optocoupler isolation. Fixed shoot-through and verified all three phases on a protoboard prototype (no load yet). Finished the schematic and routed the power PCB (not yet fabricated).}
 \vspace{1.5pt}
 
 \projtitle{Analog Motor Position Mirroring --- State Observer (team of 3)}
 \projtech{Op-amps, state-space control, KiCad, STM32H5}
 \projlink{https://github.com/IKGB105/Analog-Motor-Position-Mirroring}{IKGB105/Analog-Motor-Position-Mirroring}
-\projdesc{A DC motor tracks the angle of a reference potentiometer using state feedback by pole placement and a full-order observer built entirely from op-amps, estimating velocity without a tachometer. Characterized the motor to get the plant model, then built, soldered and brought up the PCB.}
+\projdesc{A DC motor tracks the angle of a reference potentiometer using state feedback by pole placement and a full-order observer built entirely from op-amps, estimating velocity without a tachometer. I characterized the motor, did the pole-placement and observer calculations, and soldered the team-designed PCB.}
 \vspace{1.5pt}
 
 \projtitle{Hot-Swap eFuse (LTC4215) --- SPICE, PCB, Thermal FEM \& STM32 Telemetry}
 \projtech{LTspice, KiCad, COMSOL Multiphysics, STM32F411 (I2C)}
 \projlink{https://github.com/IKGB105/EFUSE-LTC4215-HotSwap}{IKGB105/EFUSE-LTC4215-HotSwap}
-\projdesc{12\,V hot-swap front-end with controlled inrush, latching overcurrent shutdown and undervoltage lockout, validated in LTspice. A coupled electrical-thermal COMSOL model showed the copper pours, not the MOSFET, dominate heating at 15\,A, which set a lower safe continuous rating. A companion STM32 board reads current, voltage and fault state over I2C.}
+\projdesc{12\,V hot-swap front-end with controlled inrush, latching overcurrent shutdown and undervoltage lockout, validated in LTspice. A coupled electrical-thermal COMSOL model showed the copper pours, not the MOSFET, dominate heating at 15\,A, which set a lower safe continuous rating. A companion STM32 board reads its telemetry over I2C.}
 \vspace{1.5pt}
 
 \projtitle{Linear vs.\ Switching Regulator Study (LM317 / LM2596)}
@@ -135,6 +134,6 @@ system at a food manufacturing plant.
 \projtitle{IoT Safety Checklist \& Hardware Interlock (production)}
 \projtech{Raspberry Pi, Node.js, Shelly relay}
 \projlink{https://github.com/IKGB105/IOT-Safety-Checklist}{IKGB105/IOT-Safety-Checklist}
-\projdesc{Deployed at a food manufacturing plant: a relay in the machine start circuit only closes once the pre-shift safety checklist is approved. Runs offline as its own access point, web server and REST API, with photo evidence and WhatsApp alerts.}
+\projdesc{Deployed at a food manufacturing plant: a relay in the machine start circuit only closes once the pre-shift safety checklist is approved. Runs fully offline on a Raspberry Pi, with photo evidence and WhatsApp alerts.}
 
 \end{document}
