@@ -45,7 +45,7 @@
 \begin{document}
 
 % ---------------- HEADER ----------------
-{\color{accent}\bfseries\fontsize{10}{10}\selectfont\MakeUppercase{Hardware Systems Engineering \textbar\ PCB Design \& Embedded Integration}}\par
+{\color{accent}\bfseries\fontsize{10}{10}\selectfont\MakeUppercase{Power Electronics \textbar\ Motor Drives \& Control \textbar\ PCB Design}}\par
 \vspace{2pt}
 {\color{primary}\bfseries\fontsize{23}{23}\selectfont Iker Emiliano Garcia Barrera}\par
 \vspace{1.5pt}
@@ -63,14 +63,13 @@ Aguascalientes, Mexico \quad\textbullet\quad
 % ---------------- OVERVIEW ----------------
 \cvsection{Overview}
 {\fontsize{10}{13.5}\selectfont
-Electronics student (7th semester, UAA) building toward complete hardware
-systems, not isolated pieces: PCB design, embedded firmware, and the digital
-logic underneath. Designed and routed boards from schematic to
-fabrication-ready Gerbers, deployed a production hardware/firmware/software
-safety-interlock system at a food manufacturing plant, and validated a power
-supply design across SPICE, KiCad, and COMSOL thermal FEM. Computer
-architecture background (RISC-V CPU model, synthesized on real FPGAs) that
-still informs how I approach hardware, no longer the main focus.
+Electronics Engineering student (UAA, GPA 9.5/10) focused on power electronics
+and motor drives for electric and automotive systems. Built and debugged a
+three-phase inverter (STM32 SPWM with hardware dead-time, isolated gate drive)
+and an analog state-observer position controller for a DC motor, and design
+power boards end to end: LTspice simulation, KiCad layout, COMSOL thermal FEM,
+and bring-up on real hardware. Also deployed a production safety-interlock
+system at a food manufacturing plant.
 }\par
 
 % ---------------- TECHNICAL SKILLS ----------------
@@ -78,65 +77,64 @@ still informs how I approach hardware, no longer the main focus.
 \begin{tabularx}{\textwidth}{@{}X@{\hspace{6pt}}X@{}}
 \begin{tcolorbox}[colback=boxbg,colframe=boxbg,boxrule=0pt,leftrule=1.4pt,colframe=accent,
   arc=1pt,left=6pt,right=4pt,top=3pt,bottom=3pt,boxsep=0pt]
-  {\color{secondary}\bfseries\fontsize{9.5}{9.5}\selectfont PCB \& Power Electronics}\par
-  \vspace{1pt}{\fontsize{9.5}{12}\selectfont KiCad (schematic to fab-ready Gerbers), LTspice, COMSOL FEM (thermal), SCR / buck / Class-D power stages, linear regulator design, PID / control-loop design}
+  {\color{secondary}\bfseries\fontsize{9.5}{9.5}\selectfont Power Electronics \& Motor Drives}\par
+  \vspace{1pt}{\fontsize{9.5}{12}\selectfont Three-phase inverters (SPWM, complementary PWM, dead-time), gate drivers (IR2110) and opto-isolation, SCR / buck / Class-D stages, hot-swap protection, LTspice, COMSOL thermal FEM}
 \end{tcolorbox}
 &
 \begin{tcolorbox}[colback=boxbg,colframe=boxbg,boxrule=0pt,leftrule=1.4pt,colframe=accent,
   arc=1pt,left=6pt,right=4pt,top=3pt,bottom=3pt,boxsep=0pt]
-  {\color{secondary}\bfseries\fontsize{9.5}{9.5}\selectfont Embedded Systems}\par
-  \vspace{1pt}{\fontsize{9.5}{12}\selectfont STM32, FreeRTOS, RFID, ARM Cortex-M4, custom drivers, cross-compiling (ARM GCC toolchain), flight-controller debugging (BetaFlight/CLI)}
+  {\color{secondary}\bfseries\fontsize{9.5}{9.5}\selectfont Control Systems}\par
+  \vspace{1pt}{\fontsize{9.5}{12}\selectfont State-space design, pole placement (Ackermann), full-order state observers, analog PID with op-amps, motor characterization, MATLAB and Python for design checks}
 \end{tcolorbox}
 \\[6pt]
 \begin{tcolorbox}[colback=boxbg,colframe=boxbg,boxrule=0pt,leftrule=1.4pt,colframe=accent,
   arc=1pt,left=6pt,right=4pt,top=3pt,bottom=3pt,boxsep=0pt]
-  {\color{secondary}\bfseries\fontsize{9.5}{9.5}\selectfont HDL \& FPGA}\par
-  \vspace{1pt}{\fontsize{9.5}{12}\selectfont Verilog (RTL), VHDL, Xilinx ISE, Gowin EDA, Amaranth HDL}
+  {\color{secondary}\bfseries\fontsize{9.5}{9.5}\selectfont Embedded Systems}\par
+  \vspace{1pt}{\fontsize{9.5}{12}\selectfont STM32 (F4, H5): advanced timers, SPI, I2C, FreeRTOS; Linux SBCs (Orange Pi, Raspberry Pi), OpenOCD/GDB, BetaFlight flight-controller debugging}
 \end{tcolorbox}
 &
 \begin{tcolorbox}[colback=boxbg,colframe=boxbg,boxrule=0pt,leftrule=1.4pt,colframe=accent,
   arc=1pt,left=6pt,right=4pt,top=3pt,bottom=3pt,boxsep=0pt]
-  {\color{secondary}\bfseries\fontsize{9.5}{9.5}\selectfont Programming \& Debug}\par
-  \vspace{1pt}{\fontsize{9.5}{12}\selectfont C, Python, ARM Assembly, C++, Git, OpenOCD/GDB, GTKWave, Linux (Arch/Manjaro, 6+ yrs daily use)}
+  {\color{secondary}\bfseries\fontsize{9.5}{9.5}\selectfont PCB, Lab \& Programming}\par
+  \vspace{1pt}{\fontsize{9.5}{12}\selectfont KiCad (schematic to fab-ready Gerbers), openEMS, oscilloscope bring-up and root-causing; C, Python, Git, Linux (6+ yrs daily use)}
 \end{tcolorbox}
 \end{tabularx}
 
 % ---------------- EDUCATION ----------------
 \cvsection{Education}
 {\color{primary}\bfseries\fontsize{10}{10}\selectfont Bachelor of Science in Electronics Engineering}\par
-{\color{textlight}\fontsize{9}{9}\selectfont Universidad Autónoma de Aguascalientes (UAA) \textbullet\ 7th Semester \textbullet\ GPA 9.5/10 \textbullet\ Cambridge English B2 Certified}\par
+{\color{textlight}\fontsize{9}{9}\selectfont Universidad Autónoma de Aguascalientes (UAA) \textbullet\ 7th Semester \textbullet\ GPA 9.5/10 \textbullet\ Excellence awards, 5th \& 6th sem. \textbullet\ Spanish (native), English B2 (Cambridge)}\par
 
 % ---------------- KEY PROJECTS ----------------
 \cvsection{Key Projects}
 
-\projtitle{IoT Safety Checklist \& Hardware Interlock System}
-\projtech{Raspberry Pi / Node.js / Shelly Smart Relay}
-\projlink{https://github.com/IKGB105/IOT-Safety-Checklist}{IKGB105/IOT-Safety-Checklist}
-\projdesc{Production system deployed at a food manufacturing plant. Digitizes pre-shift machine safety checklists and physically interlocks machine startup — a smart relay wired into the start-button circuit only closes after the checklist is approved. Runs fully offline as its own WiFi access point, web server, and REST API, with photo evidence capture, automated WhatsApp alerts, and an audited supervisor-override flow. Strongest evidence of full-stack integration: hardware, firmware, and software, actually running, not a class exercise.}
+\projtitle{Three-Phase Inverter for Motor Drive (team of 3)}
+\projtech{STM32H5, IR2110, HCPL opto-isolation, KiCad}
+\projlink{https://github.com/IKGB105/Three-Phase-Inverter}{IKGB105/Three-Phase-Inverter}
+\projdesc{DC-to-three-phase inverter for an electric machines course. Sine-PWM from a lookup table on the STM32H5 advanced timer (TIM1), with complementary outputs and hardware dead-time, driving IR2110 half-bridge drivers behind optocoupler isolation. Debugged shoot-through on the prototype; finished the schematic and routed the power board (power planes, high-current paths).}
 \vspace{1.5pt}
 
-\projtitle{ARM Processor PCB Design}
-\projtech{KiCad, 2-Layer PCB, ARM Cortex-M (QFP)}
-\projlink{https://github.com/IKGB105/PCB-ARM-Kicad}{IKGB105/PCB-ARM-Kicad}
-\projdesc{Designed and routed a 2-layer PCB from schematic capture through fabrication-ready Gerbers and drill files, around an ARM Cortex-M MCU with USB power/programming, user I/O, and expansion headers for BOOT mode selection and a camera interface. Used a ground pour across the stackup to keep return paths short without a dedicated internal ground plane.}
+\projtitle{Analog Motor Position Mirroring --- State Observer (team of 3)}
+\projtech{Op-amps, state-space control, KiCad, STM32H5}
+\projlink{https://github.com/IKGB105/Analog-Motor-Position-Mirroring}{IKGB105/Analog-Motor-Position-Mirroring}
+\projdesc{A DC motor tracks the angle of a reference potentiometer using state feedback by pole placement and a full-order observer built entirely from op-amps, estimating velocity without a tachometer. Characterized the motor to get the plant model, then built, soldered and brought up the PCB.}
 \vspace{1.5pt}
 
-\projtitle{Adjustable LM317 Power Supply — SPICE, PCB \& Thermal FEM}
+\projtitle{Hot-Swap eFuse (LTC4215) --- SPICE, PCB, Thermal FEM \& STM32 Telemetry}
+\projtech{LTspice, KiCad, COMSOL Multiphysics, STM32F411 (I2C)}
+\projlink{https://github.com/IKGB105/EFUSE-LTC4215-HotSwap}{IKGB105/EFUSE-LTC4215-HotSwap}
+\projdesc{12\,V hot-swap front-end with controlled inrush, latching overcurrent shutdown and undervoltage lockout, validated in LTspice. A coupled electrical-thermal COMSOL model showed the copper pours, not the MOSFET, dominate heating at 15\,A, which set a lower safe continuous rating. A companion STM32 board reads current, voltage and fault state over I2C.}
+\vspace{1.5pt}
+
+\projtitle{Linear vs.\ Switching Regulator Study (LM317 / LM2596)}
 \projtech{LTspice, KiCad, COMSOL Multiphysics}
 \projlink{https://github.com/IKGB105/LM317-Adjustable-PowerSupply}{IKGB105/LM317-Adjustable-PowerSupply}
-\projdesc{End-to-end power supply design documented as an engineering logbook: LTspice simulation of the adjustable topology, KiCad PCB layout, and a COMSOL thermal FEM study of the regulator's worst-case junction temperature that drove two rounds of heatsink selection. Simulation caught a real 76\,mV arithmetic error in an earlier hand-calculation before it propagated further. Companion LM2596 buck converter root-caused its thermal limit to the catch diode, not the regulator.}
+\projdesc{Same load, two topologies: regulator loss drops from 5.37\,W to 0.44\,W and junction temperature from $\sim$144\,°C to 44\,°C. The thermal sweep traced the buck's real limit to the catch diode and a single isolated ground via, not the regulator.}
 \vspace{1.5pt}
 
-\projtitle{Hot-Swap eFuse (LTC4215) --- SPICE, PCB \& Thermal FEM}
-\projtech{LTspice, KiCad, COMSOL Multiphysics}
-\projlink{https://github.com/IKGB105/EFUSE-LTC4215-HotSwap}{IKGB105/EFUSE-LTC4215-HotSwap}
-\projdesc{12V hot-swap/eFuse front-end: controlled inrush, latching overcurrent shutdown, and auto-retry undervoltage lockout, validated in LTspice against the IC's internal startup-delay behavior. A coupled electrical-thermal COMSOL model found the copper pours themselves were the dominant heat source at the rated 15A, driving a lower, thermally-safe continuous-current recommendation.}
-
-% ---------------- LANGUAGES ----------------
-\cvsection{Languages}
-\begin{tabularx}{\textwidth}{@{}X X@{}}
-{\color{primary}\bfseries\fontsize{9.5}{9.5}\selectfont Spanish} {\color{textlight}\fontsize{9}{9}\selectfont --- Native} &
-{\color{primary}\bfseries\fontsize{9.5}{9.5}\selectfont English} {\color{textlight}\fontsize{9}{9}\selectfont --- B2 (Cambridge Certified)}
-\end{tabularx}
+\projtitle{IoT Safety Checklist \& Hardware Interlock (production)}
+\projtech{Raspberry Pi, Node.js, Shelly relay}
+\projlink{https://github.com/IKGB105/IOT-Safety-Checklist}{IKGB105/IOT-Safety-Checklist}
+\projdesc{Deployed at a food manufacturing plant: a relay in the machine start circuit only closes once the pre-shift safety checklist is approved. Runs offline as its own access point, web server and REST API, with photo evidence and WhatsApp alerts.}
 
 \end{document}
